@@ -3,6 +3,7 @@
 Recent daily engineering check-ins.
 
 - [2026 12 05 Morning Plan](2026/12/2026-12-05-morning-plan.md)
+- [2026 12 05 Evening Summary](2026/12/2026-12-05-evening-summary.md)
 - [2026 12 05 Afternoon Progress](2026/12/2026-12-05-afternoon-progress.md)
 - [2026 12 04 Morning Plan](2026/12/2026-12-04-morning-plan.md)
 - [2026 12 04 Afternoon Progress](2026/12/2026-12-04-afternoon-progress.md)
@@ -121,4 +122,3 @@ Recent daily engineering check-ins.
 - [2026 10 25 Afternoon Progress](2026/10/2026-10-25-afternoon-progress.md)
 - [2026 10 24 Morning Plan](2026/10/2026-10-24-morning-plan.md)
 - [2026 10 24 Evening Summary](2026/10/2026-10-24-evening-summary.md)
-- [2026 10 24 Afternoon Progress](2026/10/2026-10-24-afternoon-progress.md)
